@@ -1,1 +1,5 @@
-Welcome to the alfresco-business-reporting wiki!
+Alfresco is a superb platform. However, reporting is not it's 'strongest feature'. Actually, there is close to none. One can build some Freemarker reports or other custom coded dashlets, but it always involves too much too complex work, and reporting demand is often 'now'.
+
+Alfresco Business Reporting is created to solve just that. Envision your possibilities if you could create your own reports in 'plain' SQL reporting. All your Alfresco Business Objects in plain tables dynamically populated with all their properties! Reports executed against them every hour/day/week/month/other... For example Reports specific for Sites or Persons, stored in that particular Site or UserHome. Adhering Alfresco's powerful permissions. A versioned stack of reports over time...
+
+Mixing login data with Categories and metadata about your sites and documents, being it (older) versions, deleted items, most active users, Sites with people being SiteManager but having an external email address... Most active users, Sites inactive for over a year. Whatever you think is important. Do some exploration using Qlikview or other ad-hoc tool.
