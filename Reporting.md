@@ -6,7 +6,7 @@ Alfresco does not like to import placeholders like ${site} and ${yyyy}. They get
 [Fix import issue video](https://www.youtube.com/watch?v=_foQZz_iGbs)
 
 #Configuration
-Each of the three levels carries configuration properties. These properties can be accessed by clicking `Edit properties` on a reporting document or folder. Each of the levels can execute all reports by clicking `Execute reports`. The reporting root can also execute all harvest definitions by clicking `Harvest all`.
+Each of the three levels carries configuration properties. These properties can be accessed by clicking `Edit properties` on a reporting document or folder. Each of the levels can execute all reports underneath by clicking `Execute reports`. The reporting root can also execute all harvest definitions by clicking `Harvest all` on the reporting root (`Data Dictionairy/Reporting`).
 
 ##Reporting root
 The reporting root owns the switches to enable or disable all report execution containers underneath, and the harvesting definitions underneath. Sometimes it is handy to just disable the thing. Next to that it defines the actual extensions for Excel and pdf.
