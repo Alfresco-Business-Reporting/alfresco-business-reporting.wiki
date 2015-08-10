@@ -44,15 +44,6 @@ Create `alfresco.xml` under `tomcat/conf/Catalina/localhost/` with the following
                 name="jdbc/alfrescoReporting"/>
 </Context>
 ```
-Remove the **folder** `tomcat/webapps/alfresco` and open `tomcat/webapps/alfresco.WAR/WEB-INF/web.xml` and add the following:
-```
-<resource-ref>
-            <description>Alfresco Reporting JNDI definitition </description>
-            <res-ref-name>jdbc/alfrescoReporting</res-ref-name>
-            <res-type>javax.sql.DataSource</res-type>
-            <res-auth>Container</res-auth>
-</resource-ref>
-```
 ## Apply AMP's
 Create two folders named `amps` and `amps_share` in your `${ALFRESCO_HOME}` (e.g. `/opt/alfresco/`).
 Add `reporting-repo.amp` to `amps` and `reporting-share.amp` to `amps_share`.
