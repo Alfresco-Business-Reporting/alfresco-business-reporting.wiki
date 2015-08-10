@@ -1,3 +1,10 @@
+* [Reporting console](#reporting-console)
+* [Last-run date](#last-run-date)
+* [Many association nodes](#many-association-nodes)
+* [Limit subtypes](#limit-subtypes)
+* [Query language](#query-language)
+* [Blacklist](#blacklist)
+
 #Reporting console
 The reporting console can be found in the `Tools` menu on the `Admin Tools` page.
 The reporting console displays the tables, if the harvesting process is running against that table, and some more details:  
