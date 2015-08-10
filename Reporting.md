@@ -3,7 +3,7 @@ There is at least 1 Reporting Root object. Underneath this Reporting Root There 
 ###Fix import issue
 Alfresco does not like to import placeholders like ${site} and ${yyyy}. They get stripped. So, go to `Data Dictionary/Reporting/Daily` and edit the properties of `usersPerSite.prpt`. Change `/documentLibrary/Reports/` into `${site}/documentLibrary/Reports/` and potentially add `${yyyy}-${MM}` to the end of that value. The `${site}` is mandatory though. See:  
 
-[Fix import issue video](https://www.youtube.com/watch?v=_foQZz_iGbs)
+[video: Fix import issue](https://www.youtube.com/watch?v=_foQZz_iGbs)
 
 #Configuration
 Each of the three levels carries configuration properties. These properties can be accessed by clicking `Edit properties` on a reporting document or folder. Each of the levels can execute all reports underneath by clicking `Execute reports`. The reporting root can also execute all harvest definitions by clicking `Harvest all` on the reporting root (`Data Dictionairy/Reporting`).
