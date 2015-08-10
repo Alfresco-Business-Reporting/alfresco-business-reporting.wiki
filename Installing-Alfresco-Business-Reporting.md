@@ -1,4 +1,4 @@
-# Prerequisite
+### Prerequisite
 * Java 7 or higher
 * A working Alfresco 4.2.0 or higher
 
