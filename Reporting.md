@@ -22,3 +22,16 @@ The reporting template contains the actual Pentaho report definition. It knows t
 The targetPath is the path where the resulting report wil be stored. This is a relative path against the base object (that very site for example), or against the targetNode (a Space assigned-by-noderef). You can make this path relative by using for example elements from [Java's SimpleDateFormat](http://docs.oracle.com/javase/7/docs/api/java/text/SimpleDateFormat.html).
 
 The targetNode is the 'named' folder where the resulting reports are stored. (These can be extended with the targetPath)
+
+#Scheduled execution
+Report execution is scheduled in 4 frequencies; hourly, daily, weekly and monthly. Some reports need to be more up-to-date than others. Drop your Pentaho report in the proper Space ('Reporting Container') and you are ready to go. Every automated execution is scheduled by a cron definition, and can be overridden using the alfresco-global-properties. The default settings are:
+```
+# hourly every 5 min past the whole hour, from 6h - 22h, on weekdays only
+reporting.execution.frequency.hourly= 0 5 6-22/1 ? * 1-5
+# daily at 00:10 on weekdays only
+reporting.execution.frequency.daily= 0 10 0 ? * 1-5 
+#every monday 0:15
+reporting.execution.frequency.weekly= 0 15 0 ? * 1
+#every 1st of the month @ 0:20
+reporting.execution.frequency.monthly= 0 20 0 1 * ?
+```
