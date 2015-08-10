@@ -45,6 +45,11 @@ Create `alfresco.xml` under `tomcat/conf/Catalina/localhost/` with the following
 </Context>
 ```
 ## Apply AMP's
+_Downloads:  
+[Alfresco Business Reporting repo AMP](https://github.com/Alfresco-Business-Reporting/alfresco-business-reporting/raw/master/reporting-repo.amp)  
+[Alfresco Business Reporting share AMP](https://github.com/Alfresco-Business-Reporting/alfresco-business-reporting/raw/master/reporting-share.amp)_
+
+
 Create two folders named `amps` and `amps_share` in your `${ALFRESCO_HOME}` (e.g. `/opt/alfresco/`).
 Add `reporting-repo.amp` to `amps` and `reporting-share.amp` to `amps_share`.
 Run `apply_amps.sh` if you are on Linux or `apply_amps.bat` if you are on Windows, both are located in `${ALFRESCO_HOME}/bin`. 
