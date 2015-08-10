@@ -2,7 +2,7 @@
 * Java 7 or higher
 * A working Alfresco 4.2.0 or higher
 
-# Installiation
+# Installation
 
 ## Create a reporting database
 This will be the database where the reporting tool will write its data to.
