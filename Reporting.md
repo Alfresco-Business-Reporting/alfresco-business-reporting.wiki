@@ -35,3 +35,7 @@ reporting.execution.frequency.weekly= 0 15 0 ? * 1
 #every 1st of the month @ 0:20
 reporting.execution.frequency.monthly= 0 20 0 1 * ?
 ```
+
+#Pentaho report definitions
+For more information on how to create your own report definitions see:  
+[How to create a basic Pentaho report for Alfresco Business Reporting](https://tpeelen.wordpress.com/2013/04/03/how-to-create-a-basic-pentaho-report-for-alfresco-business-reporting/)
