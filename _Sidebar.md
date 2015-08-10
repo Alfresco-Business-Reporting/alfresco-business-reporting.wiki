@@ -3,4 +3,5 @@
 **[Quick start](https://github.com/Alfresco-Business-Reporting/alfresco-business-reporting/wiki/Quick-start)**  
 
 **[Harvesting](https://github.com/Alfresco-Business-Reporting/alfresco-business-reporting/wiki/Harvesting)**  
+**[Reporting](https://github.com/Alfresco-Business-Reporting/alfresco-business-reporting/wiki/Reporting)**  
 
