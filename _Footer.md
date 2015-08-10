@@ -1,1 +1,1 @@
-_Guide originally written by Tjarda Peelen - [blog](https://tpeelen.wordpress.com/)_
+_Guide originally written by [Tjarda Peelen](https://tpeelen.wordpress.com/)_
