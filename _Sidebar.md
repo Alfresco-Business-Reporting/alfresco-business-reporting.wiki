@@ -7,3 +7,4 @@
 
 **[Advanced harvesting](https://github.com/Alfresco-Business-Reporting/alfresco-business-reporting/wiki/Advanced-harvesting)**  
 **[Advanced reporting](https://github.com/Alfresco-Business-Reporting/alfresco-business-reporting/wiki/Advanced-reporting)**
+**[Advanced installation](https://github.com/Alfresco-Business-Reporting/alfresco-business-reporting/wiki/Advanced-installation)**
