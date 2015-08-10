@@ -1,6 +1,14 @@
+* [Fix import issue](#fix-import-issue)
+* [Configuration](#configuration)
+  * [Reporting root](#reporting-root)
+  * [Reporting container](#reporting-container)
+  * [Reporting template](#reporting-template)
+* [Scheduled execution](#scheduled-execution)
+* [Pentaho report definitions](#pentaho-report-definitions)
+
 There is at least 1 Reporting Root object. Underneath this Reporting Root There are some Reporting Containers. The Reporting Containers own the report execution frequency. Inside the reporting Containers there are the actual Reporting Templates, the Pentaho report definitions.
 
-###Fix import issue
+#Fix import issue
 Alfresco does not like to import placeholders like ${site} and ${yyyy}. They get stripped. So, go to `Data Dictionary/Reporting/Daily` and edit the properties of `usersPerSite.prpt`. Change `/documentLibrary/Reports/` into `${site}/documentLibrary/Reports/` and potentially add `${yyyy}-${MM}` to the end of that value. The `${site}` is mandatory though. See:  
 
 [video: Fix import issue](https://www.youtube.com/watch?v=_foQZz_iGbs)
