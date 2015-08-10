@@ -1,3 +1,15 @@
+* [Prerequisite](#prerequisite)
+* [Report output folder](#report-output-folder)
+* [Different JNDI entry](#different-jndi-entry)
+* [Login auditing](#login-auditing)
+* [Change JNDI connection in your Report Designer](#change-jndi-connection-in-your-report-designer)
+* [The default mapping of alfresco property types versus SQL column types](#the-default-mapping-of-alfresco-property-types-versus-sql-column-types)
+* [Define exceptions to the mapping](#define-exceptions-to-the-mapping)
+* [Make the tool stop indexing the deleted items into the reporting database](#make-the-tool-stop-indexing-the-deleted-items-into-the-reporting-database)
+* [Change the timing of Report Execution or Harvesting](#change-the-timing-of-report-execution-or-harvesting)
+* [Timestamps and timezone](#timestamps-and-timezone)
+* [Oracle and timezone](#oracle-and-timezone)
+
 ### Prerequisite
 [Installing Alfresco Business Reporting](https://github.com/Alfresco-Business-Reporting/alfresco-business-reporting/wiki/Installation)
 
@@ -16,7 +28,7 @@ The reporting tool enables Alfresco's auditing framework by default. It adds an 
 # Enable harvesting of login data
 audit.enabled=true
 ```
-#Change JNDI connection in your ReportDefinition/Report Designer
+#Change JNDI connection in your Report Designer
 In Tomcat, your app-server knows how to resole the JNDI uri against the database. Using Report Designer on your desktop has no app-server. Therefore simple-jndi is in place. Your OS needs to tell Report Designer about JNDI. 
 Navigate to your user home and then .pentaho/simple-jndi. On my laptop (Windows) it is: `C:\Users\tpeelen\.pentaho\simple-jndi` Open `default.properties` and add to this list of JNDI entries:
 ```
@@ -65,7 +77,7 @@ zone=VARCHAR(100)
 # label = category label
 label=VARCHAR(100)
 ```
-##Define exceptions to the mapping
+#Define exceptions to the mapping
 Create a file `tomcat/shared/classes/alfresco/extension/reporting-custom-model.properties`. In there you can list your named properties, and define a custom mapping. This is quite handy, since MySQL has a limited row length. The sum of the length of the columns is limited. The default settings are rather generic. If you have many additional properties in your `documents/folders/other`, you run out of this row-limit. One way to solve this is to fine tune your mapping. (The other is to blacklist properties you don't need. See [Advanced harvesting](https://github.com/Alfresco-Business-Reporting/alfresco-business-reporting/wiki/Advanced-harvesting)) The content of the file in transformed into a Properties object. You can use the #-sign to comment a line out. The lines below are what I use (among some custom prop's):
 ```
 sys_store_identifier=VARCHAR(50)
