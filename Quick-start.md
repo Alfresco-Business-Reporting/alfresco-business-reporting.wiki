@@ -1,3 +1,7 @@
+* [Prerequisite](#prerequisite)
+* [Harvesting](#harvesting)
+* [Reporting](#reporting)
+
 ### Prerequisite
 [Installing Alfresco Business Reporting](https://github.com/Alfresco-Business-Reporting/alfresco-business-reporting/wiki/Installation)
 
