@@ -1,5 +1,6 @@
 **[Home](https://github.com/Alfresco-Business-Reporting/alfresco-business-reporting/wiki)**  
 **[Installation](https://github.com/Alfresco-Business-Reporting/alfresco-business-reporting/wiki/Installation)**  
 **[Quick start](https://github.com/Alfresco-Business-Reporting/alfresco-business-reporting/wiki/Quick-start)**  
+***
 **[Harvesting](https://github.com/Alfresco-Business-Reporting/alfresco-business-reporting/wiki/Harvesting)**  
 
