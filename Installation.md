@@ -1,14 +1,14 @@
-* [Prerequisite](#Prerequisite)
-* [Installation](#Installation)
-  * [Create a reporting database](#Create a reporting database)
-  * [Configure Tomcat for JNDI](#Configure Tomcat for JNDI)
-  * [Apply AMP's](#Apply AMP's)
+* [Prerequisite](#prerequisite)
+* [Installation](#installation)
+  * [Create a reporting database](#create-a-reporting-database)
+  * [Configure Tomcat for JNDI](#configure-tomcat-for-jndi)
+  * [Apply AMP's](#apply-amps)
 
 ###Prerequisite
 * Java 7 or higher
 * A working Alfresco 4.2.0 or higher
 
-#Installation
+# Installation
 
 ##Create a reporting database
 This will be the database where the reporting tool will write its data to.
@@ -50,7 +50,7 @@ Create `alfresco.xml` under `tomcat/conf/Catalina/localhost/` with the following
                 name="jdbc/alfrescoReporting"/>
 </Context>
 ```
-##Apply AMP's
+##Apply AMPs
 _Downloads:  
 [Alfresco Business Reporting repo AMP](https://github.com/Alfresco-Business-Reporting/alfresco-business-reporting/raw/master/reporting-repo.amp)  
 [Alfresco Business Reporting share AMP](https://github.com/Alfresco-Business-Reporting/alfresco-business-reporting/raw/master/reporting-share.amp)_
