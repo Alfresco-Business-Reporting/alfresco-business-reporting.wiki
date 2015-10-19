@@ -1,4 +1,10 @@
-
+* [Harvesting](#harvesting)
+  * [Lucene queries](#lucene_queries)
+  * [Categories](#categories)
+  * [Users, groups and sitegroups](#users_groups_and_sitegroups)
+  * [Auditing information](#auditing_information)
+* [Data Dictionary and behaviours](#data_dictionary_and_behaviours)
+* [History] (#history)
 
 # Harvesting
 ## Lucene queries
@@ -11,7 +17,7 @@ You are able to define a set of root categories to be added to the reporting DB.
 You can enable the extraction of users, and groups to the reporting database. Users wil expose all user properties into the reporting database. Groups will display all group and their members. Groups having groups are not in the repository, since I have no clue about a decent SQL query to recursively retrieve the number of groups (in path-form) a person has access to... SiteGroups is a table showing Site, Role, Member. So for each site you will be able to retrieve the SiteManagers etc., or find out to what sites a user has access.
 ## Auditing information
 Initially I started using the JSON auditing feed. However, I ran into trouble having to authenticate. I switched to the AuditingService. But this service uses a call-back mechanism, and little documentation. In the end, it appears that the auditing framework uses a few fixed properties (username, timestamp and an id), and the remaining properties are stored in a Map. I use each key to create a (text based) column in the reporting database (VARCHAR100), and the value to insert the value into the database.
-#Data Dictionairy & behaviours
+#Data Dictionary and behaviours
 * Files underneath a ReportingContainer will be specialized into type ReportingDefiniton
 * Files underneath the ReportingRoot are specialized into HarvestDefinition
 * Folders underneath the ReportingRoot are specialized into ReportingContainers
