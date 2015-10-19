@@ -1,9 +1,14 @@
+* [Delay property] (#delay-property)
 * [Reporting console](#reporting-console)
 * [Last-run date](#last-run-date)
 * [Many association nodes](#many-association-nodes)
 * [Limit subtypes](#limit-subtypes)
 * [Query language](#query-language)
 * [Blacklist](#blacklist)
+
+#Delay property
+Some Alfresco repositories have so much content in them, that it can take a few minutes before it is being indexed by Solr/Lucene. However, the last modified date of a node remains the same, this means that is a harvest run is done AFTER the node is modified, but BEFORE it is indexed, the node will not be updated in the reporting database. To prevent this unwanted behaviour, you can add a delay property containing the amount of milliseconds to 'look back' in the global-properties. For example:  
+`reporting.harvest.delay=3600000`
 
 #Reporting console
 The reporting console can be found in the `Tools` menu on the `Admin Tools` page.
