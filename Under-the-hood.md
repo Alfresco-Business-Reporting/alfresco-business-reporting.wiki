@@ -15,6 +15,7 @@ Initially I started using the JSON auditing feed. However, I ran into trouble ha
 * Files underneath a ReportingContainer will be specialized into type ReportingDefiniton
 * Files underneath the ReportingRoot are specialized into HarvestDefinition
 * Folders underneath the ReportingRoot are specialized into ReportingContainers
+
 # History
 This tool intially started as a sort of Javascript API. The idea back then was that you usually 'want something else', and the matter is too complex for configuration. A year later I decided that complexity can be made (more) simple. And configurable. Another year later this version is released.
 
