@@ -35,9 +35,9 @@ This method will reset the lastsuccesfulrun date to null (okay, somewhere close 
 
 If you are on version 1.1.0.0 or above, you can start harvesting from javacript using:
 
-`reporting.harvestMoreFrequent();`
-`reporting.harvestLessFrequent();`
-`reporting.harvestAll();`
+`reporting.harvestMoreFrequent();`  
+`reporting.harvestLessFrequent();`  
+`reporting.harvestAll();`  
 
 (Version 1.2 and above has harvesting via Share actions enabled)
 
