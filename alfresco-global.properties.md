@@ -41,12 +41,14 @@ Reporting related properties that can be defined in alfresco-global.properties. 
     # @TODO: Validate if we store the modified date from the audit event, or the system timestamp of that moment... 
     reporting.harvest.audit.maxResults=50000
 
-
     reporting.harvest.treshold.child.assocs=10
     reporting.harvest.treshold.sourcetarget.assocs=10
     
     # allow resetting all status=Running tables into status=Done at startup of Alfresco repository
     reporting.resetStatusAtStartup.enabled=true
+
+    #Delay to compensate for the time Solr is indexing. (milliseconds)
+    reporting.harvest.delay=3600000
 
     #Determines if the Archive-SpacesStore is indexed by solr/lucene or not. Standard is true
     #reporting.harvest.archive.indexed=true
